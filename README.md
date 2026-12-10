@@ -1,6 +1,6 @@
 # Mini_DBeaver
 
-## Autoría / Integrante
+## Integrante
 * **Cinthia Guadalupe Trejo Moo**
 
 ## Descripción del Proyecto
